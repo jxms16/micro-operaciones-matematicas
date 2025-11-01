@@ -1,0 +1,117 @@
+===========================================
+COMANDOS PARA SUBIR A GITHUB
+===========================================
+
+1. NAVEGAR A LA CARPETA DEL PROYECTO:
+--------------------------------------
+   cd C:\Users\Juans\Downloads\Mates
+
+
+2. INICIALIZAR GIT (si es la primera vez):
+-------------------------------------------
+   git init
+
+
+3. CREAR REPOSITORIO EN GITHUB:
+--------------------------------
+   - Ve a https://github.com
+   - Click en el "+" arriba a la derecha
+   - Selecciona "New repository"
+   - Nombre: "mathematical-microservices" (o el que prefieras)
+   - Description: "Sistema de microservicios para operaciones matemáticas con React"
+   - NO marques "Initialize with README"
+   - Click en "Create repository"
+
+
+4. AGREGAR EL REMOTE DE GITHUB:
+--------------------------------
+   git remote add origin https://github.com/TU_USUARIO/mathematical-microservices.git
+   
+   (Reemplaza TU_USUARIO con tu nombre de usuario de GitHub)
+
+
+5. VERIFICAR EL ESTADO:
+-----------------------
+   git status
+
+
+6. AGREGAR TODOS LOS ARCHIVOS:
+-------------------------------
+   git add .
+
+
+7. HACER EL PRIMER COMMIT:
+---------------------------
+   git commit -m "Initial commit: Sistema completo de microservicios matemáticos"
+
+
+8. SUBIR A GITHUB:
+------------------
+   git branch -M main
+   git push -u origin main
+
+
+===========================================
+COMANDOS PARA ACTUALIZACIONES FUTURAS:
+===========================================
+
+Para hacer cambios y subirlos después:
+
+   1. git add .
+   
+   2. git commit -m "Descripción de los cambios"
+   
+   3. git push
+
+
+===========================================
+COMANDOS ÚTILES:
+===========================================
+
+Ver historial de commits:
+   git log --oneline
+
+Ver qué archivos cambiaron:
+   git status
+
+Ver los cambios específicos:
+   git diff
+
+Deshacer cambios no guardados (CUIDADO):
+   git restore .
+
+Ver ramas:
+   git branch
+
+Cambiar de rama:
+   git checkout nombre_rama
+
+Crear nueva rama:
+   git checkout -b nueva_rama
+
+===========================================
+TROUBLESHOOTING:
+===========================================
+
+Si GitHub rechaza el push:
+   git pull origin main --rebase
+   git push -u origin main
+
+Si tienes conflictos:
+   git pull origin main
+   (Resolver conflictos manualmente)
+   git add .
+   git commit -m "Resolve conflicts"
+   git push
+
+Para forzar push (SOLO si sabes lo que haces):
+   git push -f origin main
+
+===========================================
+CONFIGURACIÓN INICIAL DE GIT (si es necesario):
+===========================================
+
+   git config --global user.name "Tu Nombre"
+   git config --global user.email "tu@email.com"
+
+

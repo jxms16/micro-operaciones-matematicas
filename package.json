@@ -1,0 +1,24 @@
+{
+  "name": "mathematical-microservices",
+  "version": "1.0.0",
+  "description": "Sistema de microservicios para operaciones matemáticas",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm run install:suma && npm run install:resta && npm run install:multiplicacion && npm run install:division && npm run install:frontend",
+    "install:suma": "cd suma && npm install",
+    "install:resta": "cd resta && npm install",
+    "install:multiplicacion": "cd multiplicacion && npm install",
+    "install:division": "cd division && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "start-all": "npm run start:suma & npm run start:resta & npm run start:multiplicacion & npm run start:division & npm run start:frontend",
+    "start:suma": "cd suma && npm start",
+    "start:resta": "cd resta && npm start",
+    "start:multiplicacion": "cd multiplicacion && npm start",
+    "start:division": "cd division && npm start",
+    "start:frontend": "cd frontend && npm start"
+  },
+  "keywords": ["microservices", "mathematics", "nodejs", "react"],
+  "author": "Mathematical Microservices",
+  "license": "MIT"
+}
+
